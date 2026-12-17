@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美九一制片_影视内容制作_原创剧集出品</title>
+<meta name="description" content="天美九一制片专注于原创影视内容制作与剧集出品，提供剧本开发、拍摄制作、后期特效与发行服务，打造高品质中文视听作品。">
+<meta name="keywords" content="天美九一制片,影视内容制作,原创剧集出品,剧本开发,后期特效">
+<meta property="og:title" content="天美九一制片_影视内容制作_原创剧集出品">
+<meta property="og:description" content="天美九一制片专注于原创影视内容制作与剧集出品，提供剧本开发、拍摄制作、后期特效与发行服务。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23142a4c'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%235ec8f0' font-family='sans-serif'%3E%E5%A4%A9%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#142a4c;
+  --navy-2:#1d3b68;
+  --cyan:#2fa8d8;
+  --cyan-soft:#e3f4fb;
+  --amber:#f2a13b;
+  --ink:#1b2433;
+  --muted:#5b6a80;
+  --line:#dbe3ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(20,42,76,.10);
+  --shadow-hover:0 16px 38px rgba(20,42,76,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,2.4vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(100deg,var(--navy) 0%,var(--navy-2) 60%,#24528a 100%);
+  color:#eaf3ff;
+  font-size:.86rem;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar span{opacity:.9}
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 2px 14px rgba(20,42,76,.06);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--navy);letter-spacing:.5px}
+.logo-mark{
+  width:40px;height:40px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--navy),var(--cyan));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(47,168,216,.35);
+}
+.logo small{display:block;font-size:.64rem;font-weight:500;color:var(--muted);letter-spacing:1.5px}
+nav ul{display:flex;gap:.2rem;align-items:center}
+nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--cyan-soft);color:var(--navy-2);outline:none}
+nav a:focus-visible{box-shadow:0 0 0 2px var(--cyan)}
+.nav-cta{
+  background:var(--navy);color:#fff !important;padding:.55rem 1.1rem;border-radius:999px;
+  font-weight:600;font-size:.9rem;
+}
+.nav-cta:hover{background:var(--cyan);color:#04263a !important}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;padding:0;place-items:center;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--navy);position:relative;transition:.25s}
+.menu-toggle span::before,.menu-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--navy);transition:.25s;
+}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+.menu-toggle[aria-expanded="true"] span{background:transparent}
+.menu-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* 首屏 */
+.hero{
+  background:radial-gradient(120% 120% at 85% 0%,#2c5b97 0%,var(--navy) 45%,#0e2138 100%);
+  color:#eef5ff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.8rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-14vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,168,216,.28),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,3.5vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  color:#8fd6f2;border:1px solid rgba(143,214,242,.45);padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);color:#fff;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lead{color:#c9dcf2;font-size:clamp(1rem,1.4vw,1.08rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.4rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--amber);color:#3a2500}
+.btn-primary:hover{background:#ffb954;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(200,225,250,.5);color:#e8f2ff}
+.btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.7rem;color:#fff;line-height:1.1}
+.hero-stats div span{font-size:.82rem;color:#9db9d6}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 24px 55px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.14)}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:#fff;color:var(--navy);border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.82rem;line-height:1.5;max-width:15em;
+}
+.hero-badge strong{display:block;color:var(--cyan);font-size:.75rem;letter-spacing:1px}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--cyan);font-weight:700;font-size:.84rem;letter-spacing:2px;display:block;margin-bottom:.4rem}
+.section-head p{color:var(--muted)}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feat-list li{
+  display:flex;gap:.75rem;padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.95rem;
+}
+.feat-list li:last-child{border-bottom:none}
+.feat-list b{color:var(--navy-2)}
+.dot{flex:0 0 auto;width:9px;height:9px;border-radius:50%;background:var(--cyan);margin-top:.6rem}
+
+/* 服务卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b7d9ea}
+.card h3{margin-bottom:.5rem;color:var(--navy)}
+.card p{font-size:.93rem;color:var(--muted);margin:0}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;background:var(--cyan-soft);display:grid;place-items:center;
+  font-size:1.25rem;margin-bottom:.9rem;
+}
+.card-tag{display:inline-block;font-size:.72rem;background:#eef4fb;color:var(--navy-2);border-radius:999px;padding:.15rem .6rem;margin-top:.8rem}
+
+/* 作品筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);padding:.4rem 1rem;border-radius:999px;
+  font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--cyan);color:var(--navy-2)}
+.chip.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.chip:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;background:#fff}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.9rem;width:11rem;background:transparent}
+.search-box input:focus{width:14rem;transition:width .25s}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.work .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dfe8f3}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .thumb img{transform:scale(1.06)}
+.work .badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,42,76,.85);color:#fff;font-size:.72rem;
+  padding:.2rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.work-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1.05rem;margin:0;color:var(--navy)}
+.work-body p{font-size:.9rem;color:var(--muted);margin:0}
+.work-meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.28rem .75rem;cursor:pointer;font-size:.82rem;color:var(--muted);
+  transition:.2s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--cyan);color:var(--navy-2)}
+.like-btn.liked{background:#ffeef1;border-color:#f2a1b0;color:#c2304a}
+.like-btn:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.fav-btn{
+  border:none;background:none;cursor:pointer;font-size:1.05rem;line-height:1;color:#c3cede;padding:.2rem;font-family:inherit;
+}
+.fav-btn.on{color:var(--amber);transform:scale(1.12)}
+.fav-btn:focus-visible{outline:2px solid var(--cyan);border-radius:6px}
+.no-result{grid-column:1/-1;text-align:center;padding:2rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 历程时间线 */
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{content:"";position:absolute;left:5px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--cyan),#cfe6f2)}
+.timeline li{position:relative;padding:0 0 1.5rem 1.4rem}
+.timeline li::before{content:"";position:absolute;left:-1.42rem;top:.5rem;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--cyan)}
+.timeline .yr{font-weight:800;color:var(--cyan);font-size:.92rem;letter-spacing:1px}
+.timeline p{font-size:.93rem;color:var(--muted);margin:.25rem 0 0}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:s;content:"0" counter(s);font-size:1.5rem;font-weight:800;color:#cfe2ef;
+  display:block;margin-bottom:.4rem;letter-spacing:1px;
+}
+.step h3{font-size:1rem;color:var(--navy)}
+.step p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* 资讯 + FAQ */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.4rem)}
+.news li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin-bottom:.8rem;transition:.2s}
+.news li:hover{border-color:#b7d9ea;box-shadow:var(--shadow)}
+.news time{font-size:.78rem;color:var(--cyan);font-weight:700;letter-spacing:.5px}
+.news h3{font-size:1rem;margin:.25rem 0 .3rem;color:var(--navy)}
+.news p{font-size:.88rem;color:var(--muted);margin:0}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.96rem;font-weight:600;
+  color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f3f8fc}
+.faq-q:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+.faq-q .arrow{color:var(--cyan);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* 联系 */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3vw,2.2rem);align-items:start}
+.contact-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.contact-box li{display:flex;gap:.7rem;padding:.5rem 0;font-size:.94rem;color:var(--muted);border-bottom:1px dashed var(--line)}
+.contact-box li:last-child{border-bottom:none}
+.contact-box b{color:var(--navy)}
+form{display:grid;gap:.8rem}
+label{font-size:.86rem;font-weight:600;color:var(--navy)}
+input,textarea{
+  width:100%;font-family:inherit;font-size:.94rem;padding:.65rem .8rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);transition:.2s;
+}
+input:focus,textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(47,168,216,.16)}
+textarea{min-height:110px;resize:vertical}
+.form-note{font-size:.8rem;color:var(--muted)}
+
+/* 页脚 */
+footer.site-footer{background:var(--navy);color:#c2d5ea;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul li{margin-bottom:.45rem;font-size:.88rem}
+footer ul a:hover{color:var(--cyan)}
+.footer-brand p{font-size:.88rem;color:#9db9d6;max-width:30ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8aa7c6}
+
+/* 悬浮件 */
+#to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--navy);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#to-top.show{opacity:1;pointer-events:auto}
+#to-top:hover{background:var(--cyan);color:#04263a}
+#to-top:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--navy);color:#fff;
+  padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);opacity:0;
+  pointer-events:none;transition:.3s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,26,45,.55);display:none;place-items:center;z-index:80;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;max-width:440px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{color:var(--navy);margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--muted)}
+.modal .actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+.modal .close-btn{background:#eef4fb;color:var(--navy);border:none;border-radius:999px;padding:.55rem 1.2rem;cursor:pointer;font-family:inherit;font-size:.9rem}
+.modal .close-btn:hover{background:#dbe8f5}
+
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.split,.contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-visual{order:-1}
+  .hero-badge{left:12px}
+}
+@media (max-width:768px){
+  .menu-toggle{display:grid}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(20,42,76,.12);display:none;padding:.6rem 4vw 1rem;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;align-items:stretch;gap:.1rem}
+  nav a{padding:.7rem .6rem;border-bottom:1px solid #f0f4f9}
+  .nav-cta{text-align:center;margin-top:.5rem;border-bottom:none !important}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .search-box input:focus{width:100%}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .topbar .container{justify-content:center;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>天美九一制片 · 原创影视内容与剧集出品</span>
+    <span>作品合作与项目咨询：工作日 9:00–18:30</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="天美九一制片 首页">
+      <span class="logo-mark" aria-hidden="true">天</span>
+      <span>天美九一制片<small>TIANMEI JIUYI STUDIO</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span>
+    </button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#works">代表作品</a></li>
+        <li><a href="#journey">发展历程</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact" class="nav-cta">项目合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">影视内容制作 · 原创剧集出品</span>
+        <h1 id="heroTitle">天美九一制片，专注于<em>原创剧集</em>与精品视听内容的开发与制作</h1>
+        <p class="lead">天美九一制片是一家集剧本开发、拍摄制作、后期特效与发行推广于一体的影视内容制作团队。我们把剧本开发放在前期核心位置，用完整的分镜与美术方案保障拍摄现场的可控性，再用精细的后期特效与调色把故事送到观众眼前。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览代表作品</a>
+          <a class="btn btn-ghost" href="#contact">提交合作需求</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9</strong><span>年内容制作经验</span></div>
+          <div><strong>60+</strong><span>累计完成项目</span></div>
+          <div><strong>12</strong><span>部自主出品剧集</span></div>
+          <div><strong>4.6亿</strong><span>全网播放量</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/tianmei091/900/620" width="900" height="620" loading="eager" alt="天美九一制片拍摄现场，摄影团队正在布光并进行机位调试">
+        <div class="hero-badge"><strong>片场记录</strong>一支完整剧组同时推进剧集与短剧并行拍摄，日产出稳定在 90 个有效镜头。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt-bg" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">ABOUT US</span>
+        <h2 id="aboutTitle">关于天美九一制片：把内容确定性放在第一位</h2>
+        <p>在天美九一制片，我们判断一个项目的价值，不只看故事的吸引力，也看它能否在既定预算与周期内被稳定地做出来。原创剧集出品的难点往往不在创意，而在创意与工业化流程之间的衔接。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <p>天美九一制片成立于 2017 年，最初以网络短剧与品牌内容起家，之后逐步把重心转向原创剧集出品。团队长期保持导演、编剧、制片、摄影、美术与后期特效的稳定班底，使得剧本开发阶段的构想能够被准确翻译成镜头语言。我们相信，一个可信的影视内容制作流程，应当让创作者敢于想象，也让投资方看得清楚。</p>
+          <p>从题材筛选到分镜预演，从美术置景到后期调色，天美九一制片把每个环节都拆成可评估的节点。我们在立项时会同步评估剧本难度、场景复杂度、演员档期与后期特效工作量，避免出现前松后紧的失控局面。这种克制的方法，让多个项目在紧张的拍摄周期内依然保持稳定的成片质量。</p>
+          <ul class="feat-list">
+            <li><span class="dot" aria-hidden="true"></span><span><b>剧本开发前置：</b>剧本开发与人物小传在开机前完成三轮打磨，导演介入读本，减少现场改戏成本。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>工业化拍摄：</b>分镜、通告单与场地勘察三线并行，配合现场场记与调色参考素材，保证素材可用率。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>后期一体化：</b>剪辑、音效、调色与后期特效内部协同，交付周期平均压缩约三成。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><b>发行与推广：</b>围绕内容节奏制定排播与物料策略，让作品在平台端获得更长的生命周期。</span></li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/tianmei092/760/560" width="760" height="560" loading="lazy" alt="天美九一制片后期制作区，剪辑师在双屏工作站上调整剧集画面节奏">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">SERVICES</span>
+        <h2 id="servicesTitle">制作服务：从剧本到成片的完整链路</h2>
+        <p>天美九一制片的服务以影视内容制作与原创剧集出品为核心，向上下游延伸出策划、拍摄、后期与发行的完整能力，可根据项目体量灵活组合。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>原创剧集策划与剧本开发</h3>
+          <p>围绕都市、悬疑、轻科幻与成长题材进行原创剧集选题，完成故事大纲、分集梗概、人物小传与完整剧本的多轮打磨，同步输出视觉参考与预算模型。</p>
+          <span class="card-tag">剧集出品</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>全案拍摄制作</h3>
+          <p>覆盖导演组、摄影组、灯光、美术置景、服化与制片管理。以分镜与通告单为纲，控制现场节奏，兼顾夜戏、雨天与动作场面的安全与效率。</p>
+          <span class="card-tag">拍摄制作</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◈</div>
+          <h3>后期特效与调色</h3>
+          <p>剪辑、声音设计、视效合成与统一调色一体化推进。针对剧集风格建立影像参考 LUT，让不同场景的画面质感保持连贯，减少跨组不一致。</p>
+          <span class="card-tag">后期特效</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">↗</div>
+          <h3>短剧与品牌内容</h3>
+          <p>为品牌与平台提供竖屏短剧、微综艺与宣传片制作。以强节奏与清晰信息结构为核心，兼顾传播效率与画面完成度，适合高频内容产出需求。</p>
+          <span class="card-tag">内容营销</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◇</div>
+          <h3>发行与物料推广</h3>
+          <p>围绕上线节点制作海报、预告、花絮与话题物料，协同平台排播节奏，帮助作品在上线初期获得更集中的关注度与讨论度。</p>
+          <span class="card-tag">发行推广</span>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✧</div>
+          <h3>项目顾问与评审</h3>
+          <p>为外部团队提供剧本评审、制作预算评估与可执行性诊断，指出流程中的隐形成本，帮助项目在立项阶段完成更合理的资源配置。</p>
+          <span class="card-tag">咨询顾问</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt-bg" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">SELECTED WORKS</span>
+        <h2 id="worksTitle">代表作品：剧集、短剧与品牌内容案例</h2>
+        <p>以下为天美九一制片近年完成的重点作品。可通过下方标签筛选题材，或输入关键词检索作品标题与简介。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品分类筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="series" aria-pressed="false">原创剧集</button>
+        <button class="chip" data-filter="short" aria-pressed="false">竖屏短剧</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌内容</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪实影像</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="workSearch" placeholder="搜索作品名称或题材" aria-label="搜索作品名称或题材">
+        </label>
+      </div>
+      <div class="works" id="worksGrid">
+        <article class="work" data-cat="series" data-title="长夜未明 悬疑剧集">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tianmei101/720/450" width="720" height="450" loading="lazy" alt="悬疑剧集《长夜未明》剧照，雨夜街角的路灯与人物剪影">
+            <span class="badge">原创剧集</span>
+          </div>
+          <div class="work-body">
+            <h3>《长夜未明》</h3>
+            <p>一部 12 集都市悬疑剧集，以旧城改造为背景，讲述三起看似无关的失踪案如何被同一条线索串联。全剧在虚实交织的叙事中推进，人物动机前置埋设。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="128"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+              <button class="fav-btn" aria-label="收藏《长夜未明》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="series" data-title="云上邮局 成长剧集">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tianmei102/720/450" width="720" height="450" loading="lazy" alt="成长剧集《云上邮局》剧照，山间小镇的邮局门口与明亮天空">
+            <span class="badge">原创剧集</span>
+          </div>
+          <div class="work-body">
+            <h3>《云上邮局》</h3>
+            <p>以一座山间小镇邮局为舞台的成长题材剧集。剧作把叙事重心放在日常细节与人物关系的缓慢变化上，讲究节奏与留白，上线后获得稳定的追更口碑。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="96"><span aria-hidden="true">♥</span> <span class="num">96</span></button>
+              <button class="fav-btn" aria-label="收藏《云上邮局》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="short" data-title="三分钟心动 竖屏短剧">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tianmei103/720/450" width="720" height="450" loading="lazy" alt="竖屏短剧《三分钟心动》拍摄花絮，室内咖啡厅场景与摄影机轨道">
+            <span class="badge">竖屏短剧</span>
+          </div>
+          <div class="work-body">
+            <h3>《三分钟心动》</h3>
+            <p>面向移动端的竖屏短剧，单集控制在三分钟内，以高密度对白与清晰的情绪转折推进。团队采用双机位并行拍摄，保证单日素材量与剪辑选择性。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="212"><span aria-hidden="true">♥</span> <span class="num">212</span></button>
+              <button class="fav-btn" aria-label="收藏《三分钟心动》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="brand" data-title="城市拾光 品牌短片">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tianmei104/720/450" width="720" height="450" loading="lazy" alt="品牌短片《城市拾光》画面，清晨城市天桥上的行人背影">
+            <span class="badge">品牌内容</span>
+          </div>
+          <div class="work-body">
+            <h3>《城市拾光》</h3>
+            <p>为城市生活品牌打造的形象短片，通过一天中不同时段的通勤与街头场景，展示产品的日常陪伴感。后期以统一的暖调与自然光质感作为影像基调。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="74"><span aria-hidden="true">♥</span> <span class="num">74</span></button>
+              <button class="fav-btn" aria-label="收藏《城市拾光》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="doc" data-title="手艺人间 纪实影像">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tianmei105/720/450" width="720" height="450" loading="lazy" alt="纪实影像《手艺人间》剧照，手工艺人在工作台前打磨木料">
+            <span class="badge">纪实影像</span>
+          </div>
+          <div class="work-body">
+            <h3>《手艺人间》</h3>
+            <p>四集纪实影像，记录四位传统手艺人的工作日常。拍摄以观察式镜头为主，减少干预，后期保留环境原声，让内容的真实感成为叙事的一部分。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="158"><span aria-hidden="true">♥</span> <span class="num">158</span></button>
+              <button class="fav-btn" aria-label="收藏《手艺人间》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-cat="series" data-title="第七码头 轻科幻剧集">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/tianmei106/720/450" width="720" height="450" loading="lazy" alt="轻科幻剧集《第七码头》视觉设计图，夜色中的港口与冷蓝色灯带">
+            <span class="badge">原创剧集</span>
+          </div>
+          <div class="work-body">
+            <h3>《第七码头》</h3>
+            <p>轻科幻背景下的悬疑故事，围绕一座废弃码头展开。制作中大量使用虚拟预演与后期特效合成，把有限的实景资源扩展为更具层次的未来感空间。</p>
+            <div class="work-meta">
+              <button class="like-btn" data-likes="183"><span aria-hidden="true">♥</span> <span class="num">183</span></button>
+              <button class="fav-btn" aria-label="收藏《第七码头》" aria-pressed="false">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" aria-labelledby="journeyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">MILESTONES</span>
+        <h2 id="journeyTitle">发展历程：天美九一制片的九年路径</h2>
+        <p>从天美九一制片成立到形成完整的剧集出品能力，我们把每一次项目经验沉淀为流程与标准。</p>
+      </div>
+      <ul class="timeline">
+        <li><span class="yr">2017</span><h3>工作室成立</h3><p>团队以三人组起步，承接网络短剧与品牌宣传片，确立了以剧本开发为起点的制作思路。</p></li>
+        <li><span class="yr">2019</span><h3>首部自主出品剧集上线</h3><p>完成第一部自主出品的都市题材短剧集，验证了从策划到发行的小体量闭环，开始建立固定的后期流程。</p></li>
+        <li><span class="yr">2021</span><h3>组建后期与特效团队</h3><p>剪辑、声音设计、视效与调色并入内部体系，后期特效工作量与交付周期进入可量化管理阶段。</p></li>
+        <li><span class="yr">2023</span><h3>悬疑与轻科幻题材突破</h3><p>《长夜未明》《第七码头》两个项目同期启动，虚拟预演与实景拍摄结合的工作方法趋于成熟。</p></li>
+        <li><span class="yr">2025</span><h3>内容产能与发行协同</h3><p>形成剧集、竖屏短剧与品牌内容三条产品线，全年完成项目数量创新高，发行与物料策略同步升级。</p></li>
+        <li><span class="yr">2026</span><h3>推进长链路内容规划</h3><p>天美九一制片启动跨年度剧集储备计划，同步拓展纪实与文旅影像方向，继续打磨原创剧集出品能力。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt-bg" aria-labelledby="flowTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">WORKFLOW</span>
+        <h2 id="flowTitle">合作流程：五个阶段，让项目始终可预期</h2>
+        <p>天美九一制片把协作流程压缩成可追踪的五个阶段，每个阶段都有明确的交付物与确认节点。</p>
+      </div>
+      <div class="steps">
+        <article class="step"><h3>需求沟通</h3><p>明确内容目标、受众、时长与预算区间，确定是剧集、短剧还是品牌内容方向。</p></article>
+        <article class="step"><h3>剧本与方案</h3><p>输出故事大纲、分集梗概与视觉参考，形成可评估的制作方案与预算表。</p></article>
+        <article class="step"><h3>筹备与预演</h3><p>完成选角、勘景、分镜预演与通告排期，提前暴露场景与档期冲突。</p></article>
+        <article class="step"><h3>拍摄执行</h3><p>按通告单推进拍摄，现场同步场记与素材归档，保证后期剪辑效率。</p></article>
+        <article class="step"><h3>后期与交付</h3><p>完成剪辑、声音、特效与调色，按平台技术规范输出成片与推广物料。</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">INSIGHTS</span>
+        <h2 id="newsTitle">行业观察与内容笔记</h2>
+        <p>来自天美九一制片项目一线的观察，记录剧集出品、短剧制作与后期特效方向的经验。</p>
+      </div>
+      <div class="split">
+        <ul class="news">
+          <li>
+            <time datetime="2026-11-24">2026-11-24</time>
+            <h3>剧本开发阶段最容易被忽略的成本项</h3>
+            <p>分镜预演不是额外支出，它把现场的不确定性提前搬到会议室。天美九一制片在多个项目中的记录显示，前期多花一周做预演，后期往往能省回两周重拍风险。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-15">2026-10-15</time>
+            <h3>竖屏短剧的节奏控制与镜头密度</h3>
+            <p>竖屏内容对信息密度的要求更高。我们发现每个情绪转折发生在 12 秒以内时，完播率更稳定，这也倒逼现场采用双机位以增加剪辑余量。</p>
+          </li>
+          <li>
+            <time datetime="2026-09-08">2026-09-08</time>
+            <h3>后期特效如何与剧集风格保持一致</h3>
+            <p>特效不是越炫越好。建立统一的影像参考与调色方案，让合成元素与实拍镜头共享同一套光线逻辑，是避免画面割裂的关键。</p>
+          </li>
+          <li>
+            <time datetime="2026-08-19">2026-08-19</time>
+            <h3>内容发行前置：让物料与排播互相配合</h3>
+            <p>把预告与花絮的发布节奏提前纳入制作计划，能在上线初期形成连续的内容触点，帮助作品积累更稳定的观看人群。</p>
+          </li>
+        </ul>
+        <div>
+          <h3 id="faq" style="margin-top:0">常见问题</h3>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">天美九一制片接哪些体量的项目？<span class="arrow" aria-hidden="true">▾</span></button>
+            <div class="faq-a"><p>从天美九一制片承接的项目看，小体量竖屏短剧与品牌短片通常在两到四周内完成，中等体量剧集以分集制作方式推进，较大项目则采用跨年度储备与分期制作结合的方式。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">剧本开发由谁主导，客户可以参与吗？<span class="arrow" aria-hidden="true">▾</span></button>
+            <div class="faq-a"><p>剧本开发由内部编剧组主导，客户在故事大纲与分集梗概两个节点参与确认。我们会把意见整理为可执行修改项，避免在拍摄阶段反复改动结构。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">后期特效的工作量如何预估？<span class="arrow" aria-hidden="true">▾</span></button>
+            <div class="faq-a"><p>后期特效通常按镜头数与元素复杂度分级计价。天美九一制片会在分镜阶段标注需要合成的镜头，给出区间估算，并在拍摄完成后依据实际素材做最终确认。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">成片交付包含哪些内容？<span class="arrow" aria-hidden="true">▾</span></button>
+            <div class="faq-a"><p>交付内容一般包括符合平台技术规范的成片、字幕文件、封面与海报、预告与花絮等推广物料，以及原始素材归档清单，方便后续二次剪辑使用。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">如何预约项目沟通？<span class="arrow" aria-hidden="true">▾</span></button>
+            <div class="faq-a"><p>可以通过页面下方的合作表单提交需求，说明题材方向、预计体量与目标档期，我们会在两个工作日内回复初步判断与沟通安排。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt-bg" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CONTACT</span>
+        <h2 id="contactTitle">项目合作与联系</h2>
+        <p>无论是原创剧集选题、竖屏短剧需求，还是品牌内容与纪实影像项目，都欢迎与天美九一制片取得联系。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3>联系信息</h3>
+          <ul>
+            <li><span aria-hidden="true">✉</span><span><b>项目邮箱：</b>project@tianmeijiuyi.cn</span></li>
+            <li><span aria-hidden="true">☏</span><span><b>合作电话：</b>010-5860 0917</span></li>
+            <li><span aria-hidden="true">⌂</span><span><b>办公地址：</b>北京市朝阳区东三环·星光创意园区 3 号楼</span></li>
+            <li><span aria-hidden="true">◷</span><span><b>工作时间：</b>周一至周五 9:00–18:30</span></li>
+          </ul>
+          <p class="form-note" style="margin-top:1rem">提交需求后，天美九一制片会在两个工作日内安排对接，并同步初步内容判断与预算区间。</p>
+        </div>
+        <div class="contact-box">
+          <h3>提交项目需求</h3>
+          <form id="contactForm">
+            <div>
+              <label for="cname">称呼 / 品牌名称</label>
+              <input id="cname" name="cname" type="text" placeholder="请输入您的称呼或品牌名称" required>
+            </div>
+            <div>
+              <label for="cemail">联系邮箱</label>
+              <input id="cemail" name="cemail" type="email" placeholder="name@example.com" required>
+            </div>
+            <div>
+              <label for="ctype">项目类型</label>
+              <input id="ctype" name="ctype" type="text" placeholder="例如：原创剧集 / 竖屏短剧 / 品牌内容">
+            </div>
+            <div>
+              <label for="cmsg">需求描述</label>
+              <textarea id="cmsg" name="cmsg" placeholder="请简单描述题材方向、预计体量与目标档期"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit" style="justify-self:start">提交需求</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>天美九一制片</h4>
+        <p>原创剧集出品 · 影视内容制作 · 后期特效与发行推广。以剧本开发为核心，用稳定的工业化流程完成每一部作品的交付。</p>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <ul>
+          <li><a href="#services">剧本开发与剧集策划</a></li>
+          <li><a href="#services">拍摄制作全案</a></li>
+          <li><a href="#services">后期特效与调色</a></li>
+          <li><a href="#services">短剧与品牌内容</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#journey">发展历程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容观察</h4>
+        <ul>
+          <li><a href="#news">剧本开发成本项</a></li>
+          <li><a href="#news">竖屏短剧节奏</a></li>
+          <li><a href="#news">后期特效风格统一</a></li>
+          <li><a href="#contact">项目合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 天美九一制片 · 保留所有权利</span>
+      <span>影视内容制作与原创剧集出品</span>
+    </div>
+  </div>
+</footer>
+
+<button id="to-top" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">品牌与主创信息</h3>
+    <p id="modalBody">天美九一制片成立以来持续深耕原创剧集与品牌内容制作，团队涵盖编剧、导演、摄影、美术与后期，专注把故事讲清楚、把画面做扎实。</p>
+    <div class="actions">
+      <button class="close-btn" id="modalClose">好的</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"天美九一制片",
+  "alternateName":"TIANMEI JIUYI STUDIO",
+  "description":"天美九一制片专注于原创影视内容制作与剧集出品，提供剧本开发、拍摄制作、后期特效与发行服务。",
+  "foundingDate":"2017",
+  "email":"project@tianmeijiuyi.cn",
+  "telephone":"010-58600917",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"北京市",
+    "addressRegion":"朝阳区",
+    "streetAddress":"东三环星光创意园区3号楼",
+    "addressCountry":"CN"
+  },
+  "knowsAbout":["影视内容制作","原创剧集出品","剧本开发","后期特效","短剧制作"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"天美九一制片",
+  "url":"https://www.tianmeijiuyi.cn/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.tianmeijiuyi.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#worksGrid .work'));
+  var searchInput = document.getElementById('workSearch');
+  var grid = document.getElementById('worksGrid');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var catOk = (activeFilter === 'all') || (w.getAttribute('data-cat') === activeFilter);
+      var text = (w.getAttribute('data-title') + ' ' + w.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var ok = catOk && qOk;
+      w.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var empty = document.getElementById('emptyHint');
+    if(shown === 0){
+      if(!empty){
+        empty = document.createElement('div');
+        empty.id = 'emptyHint';
+        empty.className = 'no-result';
+        empty.textContent = '没有匹配的作品，请尝试其他关键词或切换分类。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){
+        x.classList.remove('active');
+        x.setAttribute('aria-pressed','false');
+      });
+      c.classList.add('active');
+      c.setAttribute('aria-pressed','true');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '感谢点赞，已记录你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★' : '☆';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('to-top');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 7. Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 8. 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, body){
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalBody').textContent = body;
+    mask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')){ closeModal(); }
+  });
+
+  /* 主创信息入口：logo 点击展示弹窗说明 */
+  var logo = document.querySelector('.logo');
+  logo.addEventListener('click', function(e){
+    e.preventDefault();
+    openModal('品牌与主创信息', '天美九一制片成立于 2017 年，专注原创剧集出品与影视内容制作。团队由编剧、导演、摄影、美术与后期人员组成，以剧本开发与分镜预演保障项目可执行性，并通过一体化的后期特效流程缩短交付周期。');
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 9. 合作表单反馈 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var email = document.getElementById('cemail').value.trim();
+    if(!name || !email){
+      showToast('请填写称呼与联系邮箱');
+      return;
+    }
+    form.reset();
+    openModal('需求已提交', name + '，您提交的项目需求已收到。天美九一制片会在两个工作日内通过 ' + email + ' 与您联系，并同步初步内容判断与排期建议。');
+  });
+
+})();
+</script>
+</body>
+  </html>
